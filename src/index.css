@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+#emp-dsb::-webkit-scrollbar{
+    display: none;
+}
+
+#alltaskScrol::-webkit-scrollbar{
+    display: none;
+}
+
+
+#task::-webkit-scrollbar{
+    display: none;
+}
